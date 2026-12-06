@@ -70,7 +70,7 @@ A controlled lab for simulating attacks, investigating logs, and documenting rem
 **University of California, Davis**  
 Bachelor of Science in Computer Science | Graduated August 2026
 
-**Certification in progress:** CompTIA Security+ (SY0-701), preparing for exam.
+**Certification:** CompTIA Security+ ce (SY0-701) · Issued December 2026
 
 **Completed courses:** Google Foundations of Cybersecurity; Google Play It Safe: Manage Security Risks.
 
